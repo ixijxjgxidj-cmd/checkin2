@@ -50,3 +50,4 @@ jobs:
           TELEGRAM_API_HOST: ${{ secrets.TELEGRAM_API_HOST }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
         run: xvfb-run --auto-servernum python checkin.py
+# schedule-sync: 2026-12-06-public
